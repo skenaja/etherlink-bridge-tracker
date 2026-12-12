@@ -1,6 +1,6 @@
 {
-  "timestamp": 1797025223452,
-  "blockNumber": 60226177,
+  "timestamp": 1797075702698,
+  "blockNumber": 60265426,
   "backfillCursor": null,
   "data": [
     {
@@ -330886,6 +330886,258 @@
       "amount": "1.0",
       "hash": "0xa86d4f302125c55cee44b8b7246d796d42c5f1ec09aff303b74e7eb48ec40632",
       "timestamp": "2026-12-11T21:30:05.000Z",
+      "type": "fast_withdraw_base58"
+    },
+    {
+      "sent": "2026-12-11",
+      "from": "0xF9e0F0A650716e7d626C66ed13459Cb92491Ac05",
+      "to": "tz1eXeKyNJoHnced163yaAUMwsszegvAE8MK",
+      "amount": "1.0",
+      "hash": "0x3926849cfbab1c5c4633e022899f3f56a986caacf273285234f1ad6bd9b72d27",
+      "timestamp": "2026-12-11T22:00:05.000Z",
+      "type": "fast_withdraw_base58"
+    },
+    {
+      "sent": "2026-12-11",
+      "from": "0xF9e0F0A650716e7d626C66ed13459Cb92491Ac05",
+      "to": "tz1eXeKyNJoHnced163yaAUMwsszegvAE8MK",
+      "amount": "1.0",
+      "hash": "0xf12e000e46f08287f404b62060af9ad9d6978e22e80a3a35b4aeef1525ef3210",
+      "timestamp": "2026-12-11T22:30:06.000Z",
+      "type": "fast_withdraw_base58"
+    },
+    {
+      "sent": "2026-12-11",
+      "from": "0xF9e0F0A650716e7d626C66ed13459Cb92491Ac05",
+      "to": "tz1eXeKyNJoHnced163yaAUMwsszegvAE8MK",
+      "amount": "1.0",
+      "hash": "0x38fe52f1cf89d98a12283195e778625462c3f72a7f4359b5cf468905c74681bd",
+      "timestamp": "2026-12-11T23:00:05.000Z",
+      "type": "fast_withdraw_base58"
+    },
+    {
+      "sent": "2026-12-11",
+      "from": "0xF9e0F0A650716e7d626C66ed13459Cb92491Ac05",
+      "to": "tz1eXeKyNJoHnced163yaAUMwsszegvAE8MK",
+      "amount": "1.0",
+      "hash": "0x654f127756ef387848213e61fa469156520b6e79aa88659877d7c33407f13317",
+      "timestamp": "2026-12-11T23:30:05.000Z",
+      "type": "fast_withdraw_base58"
+    },
+    {
+      "sent": "2026-12-12",
+      "from": "0xF9e0F0A650716e7d626C66ed13459Cb92491Ac05",
+      "to": "tz1eXeKyNJoHnced163yaAUMwsszegvAE8MK",
+      "amount": "1.0",
+      "hash": "0xbb03b456a63ed89dbd6309852568d4b390204b3e146ac9d57e9b449f4f0b840e",
+      "timestamp": "2026-12-12T00:00:06.000Z",
+      "type": "fast_withdraw_base58"
+    },
+    {
+      "sent": "2026-12-12",
+      "from": "0xF9e0F0A650716e7d626C66ed13459Cb92491Ac05",
+      "to": "tz1eXeKyNJoHnced163yaAUMwsszegvAE8MK",
+      "amount": "1.0",
+      "hash": "0x0a02d33ab14e4362395b2a281d78d82c5337a3dbc21794ba1b40485618864e6c",
+      "timestamp": "2026-12-12T00:30:05.000Z",
+      "type": "fast_withdraw_base58"
+    },
+    {
+      "sent": "2026-12-12",
+      "from": "0xF9e0F0A650716e7d626C66ed13459Cb92491Ac05",
+      "to": "tz1eXeKyNJoHnced163yaAUMwsszegvAE8MK",
+      "amount": "1.0",
+      "hash": "0x59f006c5b0db358f2d77764566d2040645b3b71bbecb5d99d3adacede199bb66",
+      "timestamp": "2026-12-12T01:00:06.000Z",
+      "type": "fast_withdraw_base58"
+    },
+    {
+      "sent": "2026-12-12",
+      "from": "0xF9e0F0A650716e7d626C66ed13459Cb92491Ac05",
+      "to": "tz1eXeKyNJoHnced163yaAUMwsszegvAE8MK",
+      "amount": "1.0",
+      "hash": "0x5954bef0980d1ecc5fd8b3a11e50e50b3f3e5e48041ed584ae6f9c9fe38764c3",
+      "timestamp": "2026-12-12T01:30:06.000Z",
+      "type": "fast_withdraw_base58"
+    },
+    {
+      "sent": "2026-12-12",
+      "from": "0xF9e0F0A650716e7d626C66ed13459Cb92491Ac05",
+      "to": "tz1eXeKyNJoHnced163yaAUMwsszegvAE8MK",
+      "amount": "1.0",
+      "hash": "0x9c8b952666d62f728c9705afef8dadfefff852fc4c55c1621c7d59926c57ebbd",
+      "timestamp": "2026-12-12T02:00:06.000Z",
+      "type": "fast_withdraw_base58"
+    },
+    {
+      "sent": "2026-12-12",
+      "from": "0xF9e0F0A650716e7d626C66ed13459Cb92491Ac05",
+      "to": "tz1eXeKyNJoHnced163yaAUMwsszegvAE8MK",
+      "amount": "1.0",
+      "hash": "0xa600901d997d3075fecc57017720b37f0e9c0e9592765796dbc374e330ee9f21",
+      "timestamp": "2026-12-12T02:30:05.000Z",
+      "type": "fast_withdraw_base58"
+    },
+    {
+      "sent": "2026-12-12",
+      "from": "0xF9e0F0A650716e7d626C66ed13459Cb92491Ac05",
+      "to": "tz1eXeKyNJoHnced163yaAUMwsszegvAE8MK",
+      "amount": "1.0",
+      "hash": "0xb4fa1ed40f486ab0d98f3cc990b0bad67a5ee8e59cb2fd31606f1bb04a934566",
+      "timestamp": "2026-12-12T03:00:05.000Z",
+      "type": "fast_withdraw_base58"
+    },
+    {
+      "sent": "2026-12-12",
+      "from": "0xF9e0F0A650716e7d626C66ed13459Cb92491Ac05",
+      "to": "tz1eXeKyNJoHnced163yaAUMwsszegvAE8MK",
+      "amount": "1.0",
+      "hash": "0x37f224c7e95da307e119fc1cdabf2c22f341632ef704c3ac9f53ed616d97d729",
+      "timestamp": "2026-12-12T03:30:06.000Z",
+      "type": "fast_withdraw_base58"
+    },
+    {
+      "sent": "2026-12-12",
+      "from": "0xF9e0F0A650716e7d626C66ed13459Cb92491Ac05",
+      "to": "tz1eXeKyNJoHnced163yaAUMwsszegvAE8MK",
+      "amount": "1.0",
+      "hash": "0x62bf926d99d5acb08bff401a821c8d9cae323c4fc46eb3203f66fa0ef8d68067",
+      "timestamp": "2026-12-12T04:00:06.000Z",
+      "type": "fast_withdraw_base58"
+    },
+    {
+      "sent": "2026-12-12",
+      "from": "0xF9e0F0A650716e7d626C66ed13459Cb92491Ac05",
+      "to": "tz1eXeKyNJoHnced163yaAUMwsszegvAE8MK",
+      "amount": "1.0",
+      "hash": "0x1f0528b2ea9c4211d6d5954b867da685380148eb0db189301b7b9c9db5b6ca73",
+      "timestamp": "2026-12-12T04:30:05.000Z",
+      "type": "fast_withdraw_base58"
+    },
+    {
+      "sent": "2026-12-12",
+      "from": "0xF9e0F0A650716e7d626C66ed13459Cb92491Ac05",
+      "to": "tz1eXeKyNJoHnced163yaAUMwsszegvAE8MK",
+      "amount": "1.0",
+      "hash": "0xfed24c3623593efd0494505bda6d817006da5d23fae4bce9fea4d6a8d5189955",
+      "timestamp": "2026-12-12T05:00:05.000Z",
+      "type": "fast_withdraw_base58"
+    },
+    {
+      "sent": "2026-12-12",
+      "from": "0xF9e0F0A650716e7d626C66ed13459Cb92491Ac05",
+      "to": "tz1eXeKyNJoHnced163yaAUMwsszegvAE8MK",
+      "amount": "1.0",
+      "hash": "0xc435cacd04b19eb100735229f714124cae885e4ca3947cb3f0f9d3ccdd3aba3f",
+      "timestamp": "2026-12-12T05:30:06.000Z",
+      "type": "fast_withdraw_base58"
+    },
+    {
+      "sent": "2026-12-12",
+      "from": "0xF9e0F0A650716e7d626C66ed13459Cb92491Ac05",
+      "to": "tz1eXeKyNJoHnced163yaAUMwsszegvAE8MK",
+      "amount": "1.0",
+      "hash": "0x3e0f89ea7d679f94898ed9a003a766645ee699ed3e424d1001b62c3b65ee42fc",
+      "timestamp": "2026-12-12T06:00:05.000Z",
+      "type": "fast_withdraw_base58"
+    },
+    {
+      "sent": "2026-12-12",
+      "from": "0xF9e0F0A650716e7d626C66ed13459Cb92491Ac05",
+      "to": "tz1eXeKyNJoHnced163yaAUMwsszegvAE8MK",
+      "amount": "1.0",
+      "hash": "0xce45b92c7fea5a3e4f0fa4bbb49a236672e121151ca1d2558ba86d7f1dc069c1",
+      "timestamp": "2026-12-12T06:30:05.000Z",
+      "type": "fast_withdraw_base58"
+    },
+    {
+      "sent": "2026-12-12",
+      "from": "0xF9e0F0A650716e7d626C66ed13459Cb92491Ac05",
+      "to": "tz1eXeKyNJoHnced163yaAUMwsszegvAE8MK",
+      "amount": "1.0",
+      "hash": "0xc8a12d8608b9289ba956d26435269286b7ee7a14fc86868a026e495f78814e0b",
+      "timestamp": "2026-12-12T07:00:06.000Z",
+      "type": "fast_withdraw_base58"
+    },
+    {
+      "sent": "2026-12-12",
+      "from": "0xF9e0F0A650716e7d626C66ed13459Cb92491Ac05",
+      "to": "tz1eXeKyNJoHnced163yaAUMwsszegvAE8MK",
+      "amount": "1.0",
+      "hash": "0x3ea16fd55a5f55bf905fbf3c6e047db3ced5099fa9fbba6e2453c425616fb614",
+      "timestamp": "2026-12-12T07:30:06.000Z",
+      "type": "fast_withdraw_base58"
+    },
+    {
+      "sent": "2026-12-12",
+      "from": "0xF9e0F0A650716e7d626C66ed13459Cb92491Ac05",
+      "to": "tz1eXeKyNJoHnced163yaAUMwsszegvAE8MK",
+      "amount": "1.0",
+      "hash": "0x44cd4925056caeb45516907784f9f6353799abcc727840f2fa80f6354e94bd67",
+      "timestamp": "2026-12-12T08:00:05.000Z",
+      "type": "fast_withdraw_base58"
+    },
+    {
+      "sent": "2026-12-12",
+      "from": "0xF9e0F0A650716e7d626C66ed13459Cb92491Ac05",
+      "to": "tz1eXeKyNJoHnced163yaAUMwsszegvAE8MK",
+      "amount": "1.0",
+      "hash": "0x681c10b7086ed62bcb7696764465c79ac7c6f899baafc4e78d7a772bf47246bf",
+      "timestamp": "2026-12-12T08:30:06.000Z",
+      "type": "fast_withdraw_base58"
+    },
+    {
+      "sent": "2026-12-12",
+      "from": "0xF9e0F0A650716e7d626C66ed13459Cb92491Ac05",
+      "to": "tz1eXeKyNJoHnced163yaAUMwsszegvAE8MK",
+      "amount": "1.0",
+      "hash": "0x61846e0db3798facc116eea018870d48cf0444bcf54a9c31b258f114e580194e",
+      "timestamp": "2026-12-12T09:00:06.000Z",
+      "type": "fast_withdraw_base58"
+    },
+    {
+      "sent": "2026-12-12",
+      "from": "0xF9e0F0A650716e7d626C66ed13459Cb92491Ac05",
+      "to": "tz1eXeKyNJoHnced163yaAUMwsszegvAE8MK",
+      "amount": "1.0",
+      "hash": "0x0660f955e8dcce19cdf0b8b8840761e67e889472f5b2e9e35fea215452df73b9",
+      "timestamp": "2026-12-12T09:30:06.000Z",
+      "type": "fast_withdraw_base58"
+    },
+    {
+      "sent": "2026-12-12",
+      "from": "0xF9e0F0A650716e7d626C66ed13459Cb92491Ac05",
+      "to": "tz1eXeKyNJoHnced163yaAUMwsszegvAE8MK",
+      "amount": "1.0",
+      "hash": "0x170f300e6609a78602b3abf8182e9ecbe7f3d56bf122c001b1b87f8264beb0c7",
+      "timestamp": "2026-12-12T10:00:06.000Z",
+      "type": "fast_withdraw_base58"
+    },
+    {
+      "sent": "2026-12-12",
+      "from": "0xF9e0F0A650716e7d626C66ed13459Cb92491Ac05",
+      "to": "tz1eXeKyNJoHnced163yaAUMwsszegvAE8MK",
+      "amount": "1.0",
+      "hash": "0x83df8dfde222139696e8215847d88a8ffe403d50b64153cbd6c7a5d178cb2345",
+      "timestamp": "2026-12-12T10:30:05.000Z",
+      "type": "fast_withdraw_base58"
+    },
+    {
+      "sent": "2026-12-12",
+      "from": "0xF9e0F0A650716e7d626C66ed13459Cb92491Ac05",
+      "to": "tz1eXeKyNJoHnced163yaAUMwsszegvAE8MK",
+      "amount": "1.0",
+      "hash": "0x714fca6f6aa97e3837bb3ec0d828e808a85ddbd22950cbd73d49b5d528bf1db9",
+      "timestamp": "2026-12-12T11:00:06.000Z",
+      "type": "fast_withdraw_base58"
+    },
+    {
+      "sent": "2026-12-12",
+      "from": "0xF9e0F0A650716e7d626C66ed13459Cb92491Ac05",
+      "to": "tz1eXeKyNJoHnced163yaAUMwsszegvAE8MK",
+      "amount": "1.0",
+      "hash": "0x1eeb669278871b8d31b33d1b13a74fe7b26c8c29888392d79aa8ff713efe176e",
+      "timestamp": "2026-12-12T11:30:06.000Z",
       "type": "fast_withdraw_base58"
     }
   ]

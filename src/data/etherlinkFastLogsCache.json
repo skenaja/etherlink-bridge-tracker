@@ -1,6 +1,6 @@
 {
-  "timestamp": 1797458459070,
-  "blockNumber": 60585299,
+  "timestamp": 1797473446598,
+  "blockNumber": 60602919,
   "data": [
     {
       "block_number": 7063573,
@@ -423227,6 +423227,114 @@
       "withdrawal_id": "37357",
       "amount": "1000000000000000000",
       "timestamp": "1797458405",
+      "payload": "0x050098f979",
+      "l2_caller": "0xF9e0F0A650716e7d626C66ed13459Cb92491Ac05"
+    },
+    {
+      "block_number": 60587256,
+      "block_hash": "0x845f1c4d2f7a196c97f7e8c4b67cb219bf17be0fe20e06d6171642d8beaf523c",
+      "block_timestamp": 1797460206,
+      "transaction_hash": "0xfcd19a7297688cc01ec0ba92eb674e0d557b393bbdb41b4708cd25d4f04c1bf4",
+      "target_receiver": "0x0000cf35399ff651c74f3c3cd55eb3b8feb089e767b0",
+      "withdrawal_id": "37358",
+      "amount": "1000000000000000000",
+      "timestamp": "1797460206",
+      "payload": "0x050098f979",
+      "l2_caller": "0xF9e0F0A650716e7d626C66ed13459Cb92491Ac05"
+    },
+    {
+      "block_number": 60589391,
+      "block_hash": "0x4efc51b5cba3a8cdc31b2db2a0a6d53e2fa789a19cd1488114a5ca5d3e090b0b",
+      "block_timestamp": 1797462006,
+      "transaction_hash": "0x38bc3d8ade59de5a95c591db2c4d07d38480b2a392bc4b661ad95434d2bfe17f",
+      "target_receiver": "0x0000cf35399ff651c74f3c3cd55eb3b8feb089e767b0",
+      "withdrawal_id": "37359",
+      "amount": "1000000000000000000",
+      "timestamp": "1797462006",
+      "payload": "0x050098f979",
+      "l2_caller": "0xF9e0F0A650716e7d626C66ed13459Cb92491Ac05"
+    },
+    {
+      "block_number": 60590655,
+      "block_hash": "0xabab336d7bca703773509950ec3d4fb444cd73a0813ce0b0c05b5371668d5590",
+      "block_timestamp": 1797463025,
+      "transaction_hash": "0xc094d130c84c33c1305d716e4bd052c4b4c4d69ba2ab0a51eac68018c8597353",
+      "target_receiver": "0x00002ac6ee24f16fa6b51ff2526dce2bda75195bc88c",
+      "withdrawal_id": "37360",
+      "amount": "235415856000000000000",
+      "timestamp": "1797463025",
+      "payload": "0x050098c6a4e001",
+      "l2_caller": "0x24eeeAE8a16f18c1811E0Ddf3F1C09C6470Fb5Ed"
+    },
+    {
+      "block_number": 60591572,
+      "block_hash": "0x6603edd41f6b80202a396096a7339c691580fcb0cff776bdcd13e0310310af14",
+      "block_timestamp": 1797463805,
+      "transaction_hash": "0x469150634c2cd5cdf5a1a9c944c7c242a5222f0e12dd02cfd9140224a21182ea",
+      "target_receiver": "0x0000cf35399ff651c74f3c3cd55eb3b8feb089e767b0",
+      "withdrawal_id": "37361",
+      "amount": "1000000000000000000",
+      "timestamp": "1797463805",
+      "payload": "0x050098f979",
+      "l2_caller": "0xF9e0F0A650716e7d626C66ed13459Cb92491Ac05"
+    },
+    {
+      "block_number": 60593330,
+      "block_hash": "0x7bc780443087e5b84609dac27de2f6a46d59e4fbb8d95ef93b64326cea5029ad",
+      "block_timestamp": 1797465606,
+      "transaction_hash": "0x2b03ee3f4db4f29cd6da81a4fa417dc138e1ced33394ff66b75ac4bdd24927e3",
+      "target_receiver": "0x0000cf35399ff651c74f3c3cd55eb3b8feb089e767b0",
+      "withdrawal_id": "37362",
+      "amount": "1000000000000000000",
+      "timestamp": "1797465606",
+      "payload": "0x050098f979",
+      "l2_caller": "0xF9e0F0A650716e7d626C66ed13459Cb92491Ac05"
+    },
+    {
+      "block_number": 60595286,
+      "block_hash": "0x1f379715039842c61db81ae34c91554539c465970c16bcfa04bfb00316c2c9a5",
+      "block_timestamp": 1797467405,
+      "transaction_hash": "0x0f3bafec5b7139a576f9ff70c68fa66903a32a9b4aab013be8add442255a8813",
+      "target_receiver": "0x0000cf35399ff651c74f3c3cd55eb3b8feb089e767b0",
+      "withdrawal_id": "37363",
+      "amount": "1000000000000000000",
+      "timestamp": "1797467405",
+      "payload": "0x050098f979",
+      "l2_caller": "0xF9e0F0A650716e7d626C66ed13459Cb92491Ac05"
+    },
+    {
+      "block_number": 60597701,
+      "block_hash": "0x4c247ce01e8332d6db11def6df242cb76470c655c29b24f4c82f0eaec155ec50",
+      "block_timestamp": 1797469206,
+      "transaction_hash": "0xc73fb5dd9d1bc069617f07ab99a200d2c7928fcf90dfc8f4fd133305fc65f272",
+      "target_receiver": "0x0000cf35399ff651c74f3c3cd55eb3b8feb089e767b0",
+      "withdrawal_id": "37364",
+      "amount": "1000000000000000000",
+      "timestamp": "1797469206",
+      "payload": "0x050098f979",
+      "l2_caller": "0xF9e0F0A650716e7d626C66ed13459Cb92491Ac05"
+    },
+    {
+      "block_number": 60600227,
+      "block_hash": "0xa75a1d25151ea802900188bd71fd6f21c1376c284429e822fc1d7a1b3e3ebe49",
+      "block_timestamp": 1797471005,
+      "transaction_hash": "0x1e3082981cb4508b97a3da3179bdbfb7306e8bdaddcadbe90c65db791a9357fd",
+      "target_receiver": "0x0000cf35399ff651c74f3c3cd55eb3b8feb089e767b0",
+      "withdrawal_id": "37365",
+      "amount": "1000000000000000000",
+      "timestamp": "1797471005",
+      "payload": "0x050098f979",
+      "l2_caller": "0xF9e0F0A650716e7d626C66ed13459Cb92491Ac05"
+    },
+    {
+      "block_number": 60602919,
+      "block_hash": "0x8e4bbc4fb247bf53988a6b99ad691dabee5f85bb49e2e6347e791950e60a0cc6",
+      "block_timestamp": 1797472806,
+      "transaction_hash": "0x371b1e52634231c0cb9f1aeb179bfe28e972e5ad1a00b1ccc0a22b6e1aa34525",
+      "target_receiver": "0x0000cf35399ff651c74f3c3cd55eb3b8feb089e767b0",
+      "withdrawal_id": "37366",
+      "amount": "1000000000000000000",
+      "timestamp": "1797472806",
       "payload": "0x050098f979",
       "l2_caller": "0xF9e0F0A650716e7d626C66ed13459Cb92491Ac05"
     }

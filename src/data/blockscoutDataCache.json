@@ -1,6 +1,6 @@
 {
-  "timestamp": 1797717137477,
-  "blockNumber": 60822232,
+  "timestamp": 1797726218708,
+  "blockNumber": 60829148,
   "backfillCursor": null,
   "data": [
     {
@@ -334684,6 +334684,51 @@
       "amount": "1.0",
       "hash": "0x70a8ab7a071332bc2e4a7bd6f5a5f03254d44f3af1c02d4237535e8881a96953",
       "timestamp": "2026-12-19T21:30:06.000Z",
+      "type": "fast_withdraw_base58"
+    },
+    {
+      "sent": "2026-12-19",
+      "from": "0xF9e0F0A650716e7d626C66ed13459Cb92491Ac05",
+      "to": "tz1eXeKyNJoHnced163yaAUMwsszegvAE8MK",
+      "amount": "1.0",
+      "hash": "0x37f7b8576173ad5347e83f04f9133a11f474c775b21f89808fe27af6343825e5",
+      "timestamp": "2026-12-19T22:00:06.000Z",
+      "type": "fast_withdraw_base58"
+    },
+    {
+      "sent": "2026-12-19",
+      "from": "0xF9e0F0A650716e7d626C66ed13459Cb92491Ac05",
+      "to": "tz1eXeKyNJoHnced163yaAUMwsszegvAE8MK",
+      "amount": "1.0",
+      "hash": "0x01a69f037cdc0fad0767e5e627e6edbba55524ffd821202a42e55ef0f1682a87",
+      "timestamp": "2026-12-19T22:30:06.000Z",
+      "type": "fast_withdraw_base58"
+    },
+    {
+      "sent": "2026-12-19",
+      "from": "0xF9e0F0A650716e7d626C66ed13459Cb92491Ac05",
+      "to": "tz1eXeKyNJoHnced163yaAUMwsszegvAE8MK",
+      "amount": "1.0",
+      "hash": "0x7f30ed7063bfb05f80a5c29502dac9f0060e60a6b1143d1ecce54a074ddda27e",
+      "timestamp": "2026-12-19T23:00:05.000Z",
+      "type": "fast_withdraw_base58"
+    },
+    {
+      "sent": "2026-12-19",
+      "from": "0xF9e0F0A650716e7d626C66ed13459Cb92491Ac05",
+      "to": "tz1eXeKyNJoHnced163yaAUMwsszegvAE8MK",
+      "amount": "1.0",
+      "hash": "0xaa07cf3af82578ad4ec4d67df59e794df7e1fe3505335cca764bafd36f7ca305",
+      "timestamp": "2026-12-19T23:30:05.000Z",
+      "type": "fast_withdraw_base58"
+    },
+    {
+      "sent": "2026-12-20",
+      "from": "0xF9e0F0A650716e7d626C66ed13459Cb92491Ac05",
+      "to": "tz1eXeKyNJoHnced163yaAUMwsszegvAE8MK",
+      "amount": "1.0",
+      "hash": "0xa26c1c206272b2a738901f3be7165722030f78627b2975f9edc9a5a0d2c3bdd9",
+      "timestamp": "2026-12-20T00:00:06.000Z",
       "type": "fast_withdraw_base58"
     }
   ]
